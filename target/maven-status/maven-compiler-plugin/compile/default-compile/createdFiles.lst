@@ -1,0 +1,12 @@
+com\inventory\model\Product$Builder.class
+com\inventory\service\exception\InsufficientStockException.class
+com\inventory\repository\InMemoryProductRepository.class
+com\inventory\model\Category.class
+com\inventory\repository\ProductRepository.class
+com\inventory\model\InventoryReport.class
+com\inventory\ui\ConsoleApp.class
+com\inventory\factory\ProductFactory.class
+com\inventory\model\Product.class
+com\inventory\service\InventoryServiceImpl.class
+com\inventory\service\exception\ProductNotFoundException.class
+com\inventory\service\InventoryService.class

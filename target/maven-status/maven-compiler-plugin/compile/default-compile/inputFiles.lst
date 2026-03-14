@@ -1,0 +1,11 @@
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\factory\ProductFactory.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\service\InventoryService.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\service\InventoryServiceImpl.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\model\Product.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\service\exception\ProductNotFoundException.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\model\InventoryReport.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\model\Category.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\repository\ProductRepository.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\service\exception\InsufficientStockException.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\repository\InMemoryProductRepository.java
+C:\Users\rodri\OneDrive\Documentos\Proyectos Learning Path\inventory-app\src\main\java\com\inventory\ui\ConsoleApp.java
